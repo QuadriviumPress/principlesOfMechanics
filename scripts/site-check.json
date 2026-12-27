@@ -1,6 +1,7 @@
 {
   "search": {
-    "ch-01-units-and-vectors": true
+    "ch-01-units-and-vectors": true,
+    "sources": false
   },
   "maxWebBytes": 21000000,
   "maxExportBytes": 1000000

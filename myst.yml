@@ -47,6 +47,8 @@ project:
     - file: chapters/ch-09-central-force-motion.md
     - file: chapters/ch-10-oscillatory-motion.md
     - file: references.md
+    - file: SOURCES.md
+      searchable: false
 site:
   template: book-theme
   title: Principles of Mechanics
@@ -57,7 +59,6 @@ site:
     logo_dark: images/logo-dark.svg
     logo_alt: Lever balanced on a triangular fulcrum
     logo_text: Principles of Mechanics
-    logo_url: /
   actions:
     - title: Springer Open Access Book
       url: https://link.springer.com/book/10.1007/978-3-030-15195-9
@@ -65,4 +66,4 @@ site:
     - title: Book catalogue
       url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
-      url: https://github.com/QuadriviumPress/principlesOfMechanics/blob/main/SOURCES.md
+      url: /sources
