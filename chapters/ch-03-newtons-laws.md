@@ -5,6 +5,8 @@ label: ch-3
 doi: 10.1007/978-3-030-15195-9_3
 ---
 
+[Problems](#review-03-problems)
+
 (sec-3-1)=
 ## 3.1 Introduction
 
@@ -1096,7 +1098,8 @@ A block held in equilibrium
 Two blocks connected by a light rope and pulled by a force
 ```
 
-**Problems**
+(review-03-problems)=
+## Problems
 
 ```{exercise}
 :label: prob-3-1

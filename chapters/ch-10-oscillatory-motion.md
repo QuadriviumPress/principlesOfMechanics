@@ -5,6 +5,8 @@ label: ch-10
 doi: 10.1007/978-3-030-15195-9_10
 ---
 
+[Problems](#review-10-problems)
+
 (sec-10-1)=
 ## 10.1 Oscillatory Motion
 
@@ -1750,7 +1752,8 @@ $x=0.05\cos 4t,\; \phi =0.$
 
 :::
 ````
-**Problems**
+(review-10-problems)=
+## Problems
 
 ```{exercise}
 :label: prob-10-1

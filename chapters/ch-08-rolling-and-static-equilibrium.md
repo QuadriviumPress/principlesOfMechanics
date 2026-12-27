@@ -5,6 +5,8 @@ label: ch-8
 doi: 10.1007/978-3-030-15195-9_8
 ---
 
+[Problems](#review-08-problems)
+
 (sec-8-1)=
 ## 8.1 Rolling Motion
 
@@ -962,6 +964,7 @@ F_{1}=0.65F_{2}=0.65(91.6 \; \mathrm {N})=59.5 \; \mathrm {N}
 A solid sphere in static equilibrium inside a wedge
 ```
 
+(review-08-problems)=
 ## Problems
 
 ```{exercise}

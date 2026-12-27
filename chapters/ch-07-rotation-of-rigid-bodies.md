@@ -5,6 +5,8 @@ label: ch-7
 doi: 10.1007/978-3-030-15195-9_7
 ---
 
+[Problems](#review-07-problems)
+
 (sec-7-1)=
 ## 7.1 Rotational Motion
 
@@ -1351,6 +1353,7 @@ A uniform disc of moment of inertia of 0.1 kg m$^{2}$ is rotating without fricti
 A uniform disc rotating without friction. Another disc that is initially at rest is dropped on the first, the two will eventually rotate with the same angular speed due to friction between them
 ```
 
+(review-07-problems)=
 ## Problems
 
 ```{exercise}

@@ -12,9 +12,11 @@ rigid bodies, rolling and static equilibrium, central force motion, and
 oscillatory motion — with worked examples and end-of-chapter problems
 throughout.
 
-This is a faithful MyST Markdown conversion of the printed book: all
-equations are live LaTeX, all figures are the original book artwork, and
-worked examples and problems are interactive directives.
+## Start reading
+
+Begin with [Units and Vectors](chapters/ch-01-units-and-vectors.md).
+Work through an example one step at a time, then try the numbered Problems
+at the end of the chapter without looking back at the example.
 
 ## Contents
 

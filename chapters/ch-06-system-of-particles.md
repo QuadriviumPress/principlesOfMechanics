@@ -10,6 +10,8 @@ doi: 10.1007/978-3-030-15195-9_6
 
 ---
 
+[Problems](#review-06-problems)
+
 (sec-6-1)=
 
 ## 6.1 System of Particles
@@ -1492,6 +1494,7 @@ A homogenous sheet with a hole
 A homogenous sheet in the x-y plane
 ```
 
+(review-06-problems)=
 ## Problems
 
 ```{exercise}
