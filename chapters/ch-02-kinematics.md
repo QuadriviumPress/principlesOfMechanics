@@ -390,7 +390,7 @@ The parallel (or tangential) component of the acceleration is always tangent to 
 
 ```{figure} ../images/ch-02/459974_1_En_2_Fig14_HTML.png
 :name: fig-2-14
-:alt: At A the acceleration of a car is in the same direction of the velocity since the latter changes only in magnitude. As it moves its velocity is changed in both magnitude and direction. Therefore at B the direction of the acceleration is at some angle to the velocity. At C the speed reaches a maxi...
+:alt: A car descends into a dip and climbs out. Acceleration arrows point along the slope at the ends and upward at the bottom.
 
 At $\mathrm{A}$ the acceleration of a car is in the same direction of the velocity since the latter changes only in magnitude. As it moves its velocity is changed in both magnitude and direction. Therefore at $\mathrm{B}$ the direction of the acceleration is at some angle to the velocity. At $\mathrm{C}$ the speed reaches a maximum and therefore the instantaneous change of speed is zero at this point and the acceleration has only a perpendicular component. As the car moves up its velocity decreases and changes in direction also, thus the acceleration has both parallel and perpendicular components. Finally at $\mathrm{E}$, the acceleration is in the opposite direction of the velocity since the velocity is decreasing but its direction is the same
 ```

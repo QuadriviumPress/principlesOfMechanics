@@ -434,7 +434,7 @@ A 6 kg block is connected to a light spring of force constant of 300 $\mathrm {N
 :::{admonition} Solution 10.6
 :class: dropdown
 
-The maximum acceleration of the lower block is $a_{\max }=\omega _{n}^{2}A$. In order for the upper block not to slip, the force of static friction between the two blocks must produce the same acceleration as the lower block. The maximum statistical frictional force that can be exerted on the upper block is $\mu _{s}mg$ and hence, the maximum acceleration that the force of static friction can produce is $\mu _{s}g$. Therefore, $\mu _{s}g=a_{\max }=\omega _{n}^{2}A$. Since
+The maximum acceleration of the lower block is $a_{\max }=\omega _{n}^{2}A$. In order for the upper block not to slip, the force of static friction between the two blocks must produce the same acceleration as the lower block. The maximum static frictional force that can be exerted on the upper block is $\mu _{s}mg$ and hence, the maximum acceleration that the force of static friction can produce is $\mu _{s}g$. Therefore, $\mu _{s}g=a_{\max }=\omega _{n}^{2}A$. Since
 
 ```{math}
 \omega _{n}=\sqrt{\frac{k}{(m+M)}}
@@ -1687,19 +1687,19 @@ where $0\le \phi \le \pi$. Hence,
 \begin{aligned} x=\frac{(^{F_{0}}/_{m})}{\sqrt{(\omega ^{2}-\omega _{n}^{2})^{2}+\gamma ^{2}\omega ^{2}}}\cos (\omega t-\phi ) \end{aligned}
 ```
 
-If the driving force is applied for a long time compared with the time that the damped vibration dies out, then the system will eventually vibrate at the same frequency of the deriving force. Therefore, the general solution of [](#eq-10-13) is called the transient solution since it approaches zero in a relativity short time whereas [](#eq-10-21) is called the steady-state solution where the system oscillates with the same frequency as the deriving force. Therefore, the amplitude of a steady-state vibration is
+If the driving force is applied for a long time compared with the time that the damped vibration dies out, then the system will eventually vibrate at the same frequency of the driving force. Therefore, the general solution of [](#eq-10-13) is called the transient solution since it approaches zero in a relatively short time whereas [](#eq-10-21) is called the steady-state solution where the system oscillates with the same frequency as the driving force. Therefore, the amplitude of a steady-state vibration is
 
 ```{math}
 A=\frac{({F_{0}}/_{m})}{\sqrt{(\omega ^{2}-\omega _{n}^{2})^{2}+\gamma ^{2}\omega ^{2}}}
 ```
 
-When the deriving frequency $\omega$ approaches the natural frequency of the system $\omega _{D}$, the amplitude of the resulting forced oscillation will increase. This is known as resonance. If the damping is very light, the amplitude reaches its peak when the deriving frequency is nearly equal to the natural frequency $\omega _{n}$. As the damping becomes heavier, the maximum amplitude shifts to lower frequencies (see [](#fig-10-25)). In the case where there is no damping at all $(b=0)$, the amplitude of resonance is infinite at $\omega =\omega _{n}.$
+When the driving frequency $\omega$ approaches the natural frequency of the system $\omega _{n}$, the amplitude of the resulting forced oscillation will increase. This is known as resonance. If the damping is very light, the amplitude reaches its peak when the driving frequency is nearly equal to the natural frequency $\omega _{n}$. As the damping becomes heavier, the maximum amplitude shifts to lower frequencies (see [](#fig-10-25)). In the case where there is no damping at all $(b=0)$, the amplitude of resonance is infinite at $\omega =\omega _{n}.$
 
 ```{figure} ../images/ch-10/459974_1_En_10_Fig25_HTML.png
 :name: fig-10-25
-:alt: When the deriving frequency omega approaches the natural frequency of the system omega D, the amplitude of the resulting forced oscillation will increase. This is known as resonance. If the damping is very light the amplitude reaches its peak when the deriving frequency is nearly equal to the nat...
+:alt: Three amplitude curves peak near the natural frequency. Greater damping lowers and broadens the peak and shifts it to the left.
 
-When the deriving frequency $\omega$ approaches the natural frequency of the system $\omega _{D}$, the amplitude of the resulting forced oscillation will increase. This is known as resonance. If the damping is very light the amplitude reaches its peak when the deriving frequency is nearly equal to the natural frequency $\omega _{n}$. As the damping becomes heavier, the maximum amplitude shifts to lower frequencies
+When the driving frequency $\omega$ approaches the natural frequency of the system $\omega _{n}$, the amplitude of the resulting forced oscillation will increase. This is known as resonance. If the damping is very light the amplitude reaches its peak when the driving frequency is nearly equal to the natural frequency $\omega _{n}$. As the damping becomes heavier, the maximum amplitude shifts to lower frequencies
 ```
 
 ````{prf:example}
@@ -1726,7 +1726,7 @@ Hence,
 x=0.04\cos (4t-0.8)
 ```
 
-Therefore, the forced vibration has the same frequency as the deriving force but lag in phase by $0.8^{\circ }$
+Therefore, the forced vibration has the same frequency as the driving force but lag in phase by $0.8^{\circ }$
 
 :::
 ````
@@ -1740,7 +1740,7 @@ In Example (10.17), find the steady-state displacement as a function of time if 
 :::{admonition} Solution 10.20
 :class: dropdown
 
-The amplitude of the forced oscillation when the angular frequency $\omega$ of the deriving force is varied.
+The amplitude of the forced oscillation when the angular frequency $\omega$ of the driving force is varied.
 
 ```{math}
 A=\frac{({F_{0}}/_{m})}{\sqrt{(\omega ^{2}-\omega _{n}^{2})^{2}+\gamma ^{2}\omega ^{2}}}=\frac{({5}/{8})}{\sqrt{((4)^{2}-(1.9)^{2})^{2}}}=0.05 \; \mathrm {m}
