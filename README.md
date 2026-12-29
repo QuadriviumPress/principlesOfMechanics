@@ -62,3 +62,7 @@ directories and are not part of the published book.
 
 © The Author(s) 2019. The book is distributed under the
 [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+
+## Source conversion
+
+See [Bindery’s conversion guide and Python helpers](https://github.com/QuadriviumPress/bindery/tree/main/skills/quadrivium-book-to-myst) for EPUB extraction, PDF rendering, cropping and LaTeX splitting.
