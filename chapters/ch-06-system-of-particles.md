@@ -297,7 +297,7 @@ Substituting $L=2\,\mathrm {m}$ gives $x_{cm}=1.7\,\mathrm {m}.$
 
 ```{figure} ../images/ch-06/459974_1_En_6_Fig5_HTML.png
 :name: fig-6-5
-:alt: A thin rod of length L=2 \; m has a linear density that increases with x
+:alt: A thin rod of length L = 2 m has a linear density that increases with x
 
 A thin rod of length $L=2 \; \mathrm {m}$ has a linear density that increases with *x*
 ```

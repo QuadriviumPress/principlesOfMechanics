@@ -965,16 +965,16 @@ where $d=r\sin \phi$ is called the moment arm of $\mathrm {F}$ where it represen
 
 ```{figure} ../images/ch-05/459974_1_En_5_Fig11_HTML.png
 :name: fig-5-11
-:alt: A particle in the x-y plane exposed to a force that lies in that plane. The resulting torque is then perpendicular to the x-y plane parallel to the -axis
+:alt: A particle in the x-y plane exposed to a force that lies in that plane. The resulting torque is then perpendicular to the x-y plane, parallel to the z-axis
 
-A particle in the x-y plane exposed to a force that lies in that plane. The resulting torque is then perpendicular to the x-y plane parallel to the -axis
+A particle in the x-y plane exposed to a force that lies in that plane. The resulting torque is then perpendicular to the x-y plane parallel to the $\mathrm {z}$-axis
 ```
 
 ```{figure} ../images/ch-05/459974_1_En_5_Fig12_HTML.png
 :name: fig-5-12
-:alt: is called the moment arm of and it represents the perpendicular distance from the axis of rotation to the line of action of
+:alt: The moment arm d of a force F, drawn as the perpendicular distance from the axis of rotation to the line of action of F
 
-is called the moment arm of and it represents the perpendicular distance from the axis of rotation to the line of action of
+$d=r\sin \phi$ is called the moment arm of $\mathrm {F}$ and it represents the perpendicular distance from the axis of rotation to the line of action of $\mathrm {F}$
 ```
 
 ````{prf:example}
