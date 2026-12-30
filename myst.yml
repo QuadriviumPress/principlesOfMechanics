@@ -27,6 +27,9 @@ project:
   open_access: true
   bibliography: references.bib
   github: QuadriviumPress/principlesOfMechanics
+  abbreviations:
+    SI: International System of Units
+    AU: astronomical unit
   toc:
     - file: index.md
     - file: chapters/ch-01-units-and-vectors.md
@@ -45,6 +48,7 @@ project:
 site:
   title: Principles of Mechanics
   options:
+    outline_maxdepth: 2
     style: css/custom.css
     favicon: images/favicon.svg
     logo: images/logo.svg
