@@ -24,6 +24,13 @@ at the end of the chapter without looking back at the example.
 :context: project
 :::
 
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->
+
 ## Attribution
 
 © The Author(s) 2019. This book is licensed under the
