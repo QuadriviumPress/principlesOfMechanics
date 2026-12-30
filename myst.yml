@@ -27,6 +27,56 @@ project:
   open_access: true
   bibliography: references.bib
   github: QuadriviumPress/principlesOfMechanics
+  thumbnail: images/social-card.png
+  subject: Physics
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
+  downloads:
+    - file: exports/principles-of-mechanics.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/principles-of-mechanics.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/principles-of-mechanics.pdf
+      articles:
+        - file: chapters/ch-01-units-and-vectors.md
+          level: 0
+        - file: chapters/ch-02-kinematics.md
+          level: 0
+        - file: chapters/ch-03-newtons-laws.md
+          level: 0
+        - file: chapters/ch-04-work-and-energy.md
+          level: 0
+        - file: chapters/ch-05-impulse-momentum-and-collisions.md
+          level: 0
+        - file: chapters/ch-06-system-of-particles.md
+          level: 0
+        - file: chapters/ch-07-rotation-of-rigid-bodies.md
+          level: 0
+        - file: chapters/ch-08-rolling-and-static-equilibrium.md
+          level: 0
+        - file: chapters/ch-09-central-force-motion.md
+          level: 0
+        - file: chapters/ch-10-oscillatory-motion.md
+          level: 0
+        - file: references.md
+          level: 0
   abbreviations:
     SI: International System of Units
     AU: astronomical unit
@@ -58,3 +108,10 @@ site:
   actions:
     - title: Springer Open Access Book
       url: https://link.springer.com/book/10.1007/978-3-030-15195-9
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/principlesOfMechanics/issues/new?labels=correction
