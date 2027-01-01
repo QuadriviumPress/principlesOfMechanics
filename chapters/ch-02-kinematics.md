@@ -5,7 +5,18 @@ label: ch-2
 doi: 10.1007/978-3-030-15195-9_2
 ---
 
-[Problems](#review-02-problems)
+[Summary](#review-02-summary) · [Self-check](#ex:review:02) · [Problems](#review-02-problems)
+
+```{tip} As you read
+:class: qp-chapter
+
+Sketch a velocity graph for a trip that ends where it began. Compare the signed areas above and below the axis.
+```
+
+```{note} Learning objectives
+- Find velocity and acceleration from a position function.
+- Predict how a change of reference frame affects a measured velocity.
+```
 
 (sec-2-1)=
 ## 2.1 Introduction
@@ -1709,6 +1720,27 @@ An object moving in one dimension along the $\mathrm{x}$-axis
 :alt: The position-time graph of a particle moving along the x -axis
 
 The position-time graph of a particle moving along the $\mathrm{x}$-axis
+```
+
+(review-02-summary)=
+## Summary
+
+```{important} Key takeaways
+Velocity measures how position changes. Acceleration measures how velocity changes, including changes in direction. A particle can therefore accelerate at constant speed.
+```
+
+```{exercise} Self-check
+:label: ex:review:02
+:enumerator: 2.0
+
+A ball is thrown straight up. At the highest point, is the velocity zero? Is the acceleration zero? Ignore air resistance.
+```
+
+```{solution} ex:review:02
+:label: sol:review:02
+:class: dropdown
+
+Only the velocity vanishes. Gravity still gives the ball a downward acceleration, so an instant later it moves downward.
 ```
 
 (review-02-problems)=

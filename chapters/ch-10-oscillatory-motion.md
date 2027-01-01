@@ -5,7 +5,18 @@ label: ch-10
 doi: 10.1007/978-3-030-15195-9_10
 ---
 
-[Problems](#review-10-problems)
+[Summary](#review-10-summary) · [Self-check](#ex:review:10) · [Problems](#review-10-problems)
+
+```{tip} As you read
+:class: qp-chapter
+
+Compare the envelopes of free and driven oscillations. What would tell you that an external source is supplying energy?
+```
+
+```{note} Learning objectives
+- Relate the natural frequency of a mass–spring oscillator to mass and stiffness.
+- Distinguish the effects of damping and periodic driving on amplitude.
+```
 
 (sec-10-1)=
 ## 10.1 Oscillatory Motion
@@ -1752,6 +1763,27 @@ $x=0.05\cos 4t,\; \phi =0.$
 
 :::
 ````
+(review-10-summary)=
+## Summary
+
+```{important} Key takeaways
+A linear restoring force sets the natural frequency. Damping removes energy, while a periodic drive can replenish it. Near resonance even a modest drive can sustain a large oscillation.
+```
+
+```{exercise} Self-check
+:label: ex:review:10
+:enumerator: 10.0
+
+You replace the mass on an ideal spring with one four times as large. How many cycles does it complete in the time the original mass took to complete ten?
+```
+
+```{solution} ex:review:10
+:label: sol:review:10
+:class: dropdown
+
+The period $T=2\pi\sqrt{m/k}$ doubles at fixed stiffness. In the same interval the new oscillator completes five cycles.
+```
+
 (review-10-problems)=
 ## Problems
 

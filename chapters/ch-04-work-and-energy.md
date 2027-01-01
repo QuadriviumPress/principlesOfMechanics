@@ -5,7 +5,18 @@ label: ch-4
 doi: 10.1007/978-3-030-15195-9_4
 ---
 
-[Problems](#review-04-problems)
+[Summary](#review-04-summary) · [Self-check](#ex:review:04) · [Problems](#review-04-problems)
+
+```{tip} As you read
+:class: qp-chapter
+
+Choose two paths joining the same points. Predict which forces would do identical work along both.
+```
+
+```{note} Learning objectives
+- Calculate work from the component of force along a path.
+- Decide when mechanical energy is conserved.
+```
 
 (sec-4-1)=
 ## 4.1 Introduction
@@ -1631,6 +1642,27 @@ Since $\cos (\pm \theta )=\theta$ and $-\cos \theta =\cos \theta$. In Chap. 10, 
 :alt: A force acting on a particle varies with position
 
 A force acting on a particle varies with position
+```
+
+(review-04-summary)=
+## Summary
+
+```{important} Key takeaways
+Net work equals the change in kinetic energy. When only conservative forces do work, gains in kinetic energy balance losses in potential energy.
+```
+
+```{exercise} Self-check
+:label: ex:review:04
+:enumerator: 4.0
+
+A sled starts from rest on each of two frictionless tracks with the same vertical drop. Does the steeper track give a greater final speed?
+```
+
+```{solution} ex:review:04
+:label: sol:review:04
+:class: dropdown
+
+Both runs convert the same gravitational potential energy into kinetic energy. The normal force does no work, so the final speeds agree even if the travel times differ.
 ```
 
 (review-04-problems)=

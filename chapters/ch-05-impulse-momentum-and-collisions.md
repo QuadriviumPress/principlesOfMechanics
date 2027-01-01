@@ -5,7 +5,18 @@ label: ch-5
 doi: 10.1007/978-3-030-15195-9_5
 ---
 
-[Problems](#review-05-problems)
+[Summary](#review-05-summary) · [Self-check](#ex:review:05) · [Problems](#review-05-problems)
+
+```{tip} As you read
+:class: qp-chapter
+
+Sketch two force pulses with different peak heights but equal areas. Compare the changes in momentum they produce.
+```
+
+```{note} Learning objectives
+- Find the impulse from a force–time graph.
+- Distinguish the conditions for conservation of momentum and kinetic energy in collisions.
+```
 
 (sec-5-1)=
 ## 5.1 Linear Momentum and Collisions
@@ -1201,6 +1212,27 @@ A particle is moving in a circle where its position as a function of time is giv
 :::
 
 ````
+
+(review-05-summary)=
+## Summary
+
+```{important} Key takeaways
+External impulse changes total linear momentum. An isolated collision conserves momentum even when kinetic energy becomes internal energy. External torque plays the corresponding role for angular momentum.
+```
+
+```{exercise} Self-check
+:label: ex:review:05
+:enumerator: 5.0
+
+Two identical carts approach each other at equal speeds and stick together. Where does the initial momentum go?
+```
+
+```{solution} ex:review:05
+:label: sol:review:05
+:class: dropdown
+
+The momenta already sum to zero. With negligible external impulse, the joined carts stay at rest. Their initial kinetic energy goes into deformation, heating and sound.
+```
 
 (review-05-problems)=
 ## Problems

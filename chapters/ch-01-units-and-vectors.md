@@ -5,7 +5,18 @@ label: ch-1
 doi: 10.1007/978-3-030-15195-9_1
 ---
 
-[Problems](#review-01-problems)
+[Summary](#review-01-summary) · [Self-check](#ex:review:01) · [Problems](#review-01-problems)
+
+```{tip} As you read
+:class: qp-chapter
+
+Test a proposed formula for speed by checking its dimensions. Can a dimensionally correct formula still have the wrong numerical factor?
+```
+
+```{note} Learning objectives
+- Check a proposed equation by comparing dimensions.
+- Resolve a vector into components and use a dot product to find a projection.
+```
 
 (sec-1-1)=
 ## 1.1 Introduction
@@ -1288,6 +1299,27 @@ By using the polar coordinates, we have $x=\cos \theta$ and $y=\sin \theta$ (sin
 :alt: The line integral along the curve using polar coordinates
 
 The line integral along the curve using polar coordinates
+```
+
+(review-01-summary)=
+## Summary
+
+```{important} Key takeaways
+A change of units changes the numerical value of a quantity while preserving its dimensions. A change of axes can change every component of a vector while preserving its length.
+```
+
+```{exercise} Self-check
+:label: ex:review:01
+:enumerator: 1.0
+
+A displacement has components 3 m east and 4 m north. You rotate the axes so the first axis points along the displacement. What are the new components?
+```
+
+```{solution} ex:review:01
+:label: sol:review:01
+:class: dropdown
+
+The length is $\sqrt{3^2+4^2}=5$ m. All of the displacement lies along the new first axis, so the components are 5 m and 0 m.
 ```
 
 (review-01-problems)=

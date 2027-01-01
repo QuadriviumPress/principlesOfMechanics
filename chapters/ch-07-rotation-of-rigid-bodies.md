@@ -5,7 +5,18 @@ label: ch-7
 doi: 10.1007/978-3-030-15195-9_7
 ---
 
-[Problems](#review-07-problems)
+[Summary](#review-07-summary) · [Self-check](#ex:review:07) · [Problems](#review-07-problems)
+
+```{tip} As you read
+:class: qp-chapter
+
+Move a small mass twice as far from a rotation axis. Predict how its contribution to rotational inertia changes.
+```
+
+```{note} Learning objectives
+- Calculate the moment of inertia about a specified axis.
+- Predict how a change in mass distribution affects angular speed at fixed angular momentum.
+```
 
 (sec-7-1)=
 ## 7.1 Rotational Motion
@@ -1351,6 +1362,27 @@ A uniform disc of moment of inertia of 0.1 kg m$^{2}$ is rotating without fricti
 :alt: A uniform disc rotating without friction. Another disc that is initially at rest is dropped on the first, the two will eventually rotate with the same angular speed due to friction between them
 
 A uniform disc rotating without friction. Another disc that is initially at rest is dropped on the first, the two will eventually rotate with the same angular speed due to friction between them
+```
+
+(review-07-summary)=
+## Summary
+
+```{important} Key takeaways
+Mass farther from the axis contributes more to the moment of inertia because distance enters squared. With zero external torque about a fixed axis, angular momentum about that axis stays constant.
+```
+
+```{exercise} Self-check
+:label: ex:review:07
+:enumerator: 7.0
+
+A spinning skater pulls in her arms, halving her moment of inertia. Neglect external torque. What happens to her angular speed and rotational kinetic energy?
+```
+
+```{solution} ex:review:07
+:label: sol:review:07
+:class: dropdown
+
+Her angular speed doubles because $I\omega$ is constant. Her rotational kinetic energy also doubles because $K=L^2/(2I)$. Her muscles supply the extra energy.
 ```
 
 (review-07-problems)=

@@ -5,7 +5,18 @@ label: ch-8
 doi: 10.1007/978-3-030-15195-9_8
 ---
 
-[Problems](#review-08-problems)
+[Summary](#review-08-summary) · [Self-check](#ex:review:08) · [Problems](#review-08-problems)
+
+```{tip} As you read
+:class: qp-chapter
+
+Choose two different pivots for the same stationary beam. Which unknown torque disappears with each choice?
+```
+
+```{note} Learning objectives
+- Relate center-of-mass speed to angular speed for rolling without slipping.
+- Choose a pivot and balance forces and torques for a stationary body.
+```
 
 (sec-8-1)=
 ## 8.1 Rolling Motion
@@ -962,6 +973,27 @@ F_{1}=0.65F_{2}=0.65(91.6 \; \mathrm {N})=59.5 \; \mathrm {N}
 :alt: A solid sphere in static equilibrium inside a wedge
 
 A solid sphere in static equilibrium inside a wedge
+```
+
+(review-08-summary)=
+## Summary
+
+```{important} Key takeaways
+In pure rolling on a stationary surface, the point of contact is instantaneously at rest. Static equilibrium requires both zero net force and zero net torque.
+```
+
+```{exercise} Self-check
+:label: ex:review:08
+:enumerator: 8.0
+
+A wheel rolls without slipping to the right at a center speed of 3 m/s. How fast does the top of the rim move relative to the ground?
+```
+
+```{solution} ex:review:08
+:label: sol:review:08
+:class: dropdown
+
+At the top, rotation adds 3 m/s to the center’s 3 m/s. The top moves right at 6 m/s. At the bottom the two contributions cancel.
 ```
 
 (review-08-problems)=

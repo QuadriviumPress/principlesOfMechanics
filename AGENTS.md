@@ -33,4 +33,7 @@ npm run build:docx
 
 ## Presentation gap
 
-Problems are `{exercise}` directives with a manual `:enumerator:` under `## Problems`. They do not use `{solution}` dropdowns. Adding hidden solutions is deferred so the converted problem numbers stay as published.
+Each chapter opens with learning objectives and includes a summary. The new self-check uses
+`N.0` and a linked dropdown solution. Keep it separate from the source problems.
+
+Problems are `{exercise}` directives with a manual `:enumerator:` under `## Problems`. The original problems do not use `{solution}` dropdowns. Adding hidden solutions is deferred so the converted problem numbers stay as published.

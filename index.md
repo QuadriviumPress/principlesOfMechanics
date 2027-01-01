@@ -15,8 +15,40 @@ throughout.
 ## Start reading
 
 Begin with [Units and Vectors](chapters/ch-01-units-and-vectors.md).
+Read the learning objectives first. Use the Summary link to revisit the main ideas.
 Work through an example one step at a time, then try the numbered Problems
 at the end of the chapter without looking back at the example.
+
+Try the **Self-check** before the problem set. Explain your prediction, then
+open the solution to compare your reasoning.
+
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} Can two nonzero vectors have a zero dot product?
+:class: dropdown qp-review
+
+Yes. Perpendicular vectors have zero projection along each other, so their dot product vanishes.
+
+[Review vectors](chapters/ch-01-units-and-vectors.md)
+```
+
+```{admonition} How much work does a purely centripetal force do in one circular orbit?
+:class: dropdown qp-review
+
+Zero. At every instant the force is perpendicular to the displacement, so each contribution to the work vanishes.
+
+[Review work and energy](chapters/ch-04-work-and-energy.md)
+```
+
+```{admonition} What happens to circular orbital speed when the orbital radius quadruples around the same planet?
+:class: dropdown qp-review
+
+The speed halves. Equating gravitational and centripetal accelerations makes the speed inversely proportional to the square root of radius.
+
+[Review circular orbits](chapters/ch-09-central-force-motion.md)
+```
 
 ## Contents
 

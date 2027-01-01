@@ -5,7 +5,18 @@ label: ch-9
 doi: 10.1007/978-3-030-15195-9_9
 ---
 
-[Problems](#review-09-problems)
+[Summary](#review-09-summary) · [Self-check](#ex:review:09) · [Problems](#review-09-problems)
+
+```{tip} As you read
+:class: qp-chapter
+
+Sketch the velocity and force at the closest and farthest points of an elliptical orbit. Where does the speed reach its maximum?
+```
+
+```{note} Learning objectives
+- Explain why a central force conserves angular momentum about its center.
+- Compare circular orbital speed and escape speed at a given radius.
+```
 
 (sec-9-1)=
 ## 9.1 Motion in a Central Force Field
@@ -1937,6 +1948,27 @@ That gives $v_{f}=1.1\times 10^{4} \; \mathrm {m}/\mathrm {s}.$
 :::
 ````
 
+
+(review-09-summary)=
+## Summary
+
+```{important} Key takeaways
+A central force has zero torque about its center. In a gravitational orbit the radius sweeps out equal areas in equal times, so a planet moves fastest at closest approach.
+```
+
+```{exercise} Self-check
+:label: ex:review:09
+:enumerator: 9.0
+
+A satellite moves from the nearest to the farthest point of an elliptical orbit. Its distance from the focus triples. How does its speed change between those points?
+```
+
+```{solution} ex:review:09
+:label: sol:review:09
+:class: dropdown
+
+At both endpoints velocity is perpendicular to the radius, so the angular momentum magnitude is $mrv$. Tripling the radius reduces the speed to one third.
+```
 
 (review-09-problems)=
 ## Problems

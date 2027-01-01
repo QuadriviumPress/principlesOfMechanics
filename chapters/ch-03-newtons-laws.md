@@ -5,7 +5,18 @@ label: ch-3
 doi: 10.1007/978-3-030-15195-9_3
 ---
 
-[Problems](#review-03-problems)
+[Summary](#review-03-summary) · [Self-check](#ex:review:03) · [Problems](#review-03-problems)
+
+```{tip} As you read
+:class: qp-chapter
+
+Draw separate force diagrams for two interacting objects. Identify a third-law pair across the diagrams.
+```
+
+```{note} Learning objectives
+- Draw a free-body diagram for a chosen object.
+- Use the net force along each axis to determine the acceleration.
+```
 
 (sec-3-1)=
 ## 3.1 Introduction
@@ -1096,6 +1107,27 @@ A block held in equilibrium
 :alt: Two blocks connected by a light rope and pulled by a force
 
 Two blocks connected by a light rope and pulled by a force
+```
+
+(review-03-summary)=
+## Summary
+
+```{important} Key takeaways
+Add only forces acting on the chosen object. The two forces in a Newton’s third-law pair act on different objects, so they belong on separate diagrams.
+```
+
+```{exercise} Self-check
+:label: ex:review:03
+:enumerator: 3.0
+
+A truck and a small car collide. Which experiences the larger contact force? Which has the larger acceleration from that force?
+```
+
+```{solution} ex:review:03
+:label: sol:review:03
+:class: dropdown
+
+The contact forces have equal magnitudes and opposite directions. Dividing by mass shows that the smaller mass experiences the larger acceleration.
 ```
 
 (review-03-problems)=

@@ -10,7 +10,18 @@ doi: 10.1007/978-3-030-15195-9_6
 
 ---
 
-[Problems](#review-06-problems)
+[Summary](#review-06-summary) · [Self-check](#ex:review:06) · [Problems](#review-06-problems)
+
+```{tip} As you read
+:class: qp-chapter
+
+Replace two particles by a single mass at their center of mass. Which aspects of their motion can this model predict?
+```
+
+```{note} Learning objectives
+- Locate the center of mass of a collection of particles.
+- Predict its motion from the external forces on the system.
+```
 
 (sec-6-1)=
 
@@ -1492,6 +1503,27 @@ A homogenous sheet with a hole
 :alt: A homogenous sheet in the x-y plane
 
 A homogenous sheet in the x-y plane
+```
+
+(review-06-summary)=
+## Summary
+
+```{important} Key takeaways
+The center of mass is a mass-weighted average of position. Internal forces can redistribute motion among the parts, but only a net external force accelerates the center of mass.
+```
+
+```{exercise} Self-check
+:label: ex:review:06
+:enumerator: 6.0
+
+Two skaters initially at rest push apart on frictionless ice. One has twice the mass of the other. Who moves farther in the same time after the push?
+```
+
+```{solution} ex:review:06
+:label: sol:review:06
+:class: dropdown
+
+The center of mass remains fixed horizontally. The lighter skater travels twice as far in the opposite direction to keep the mass-weighted average position fixed.
 ```
 
 (review-06-problems)=
