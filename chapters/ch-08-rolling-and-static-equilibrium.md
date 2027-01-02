@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-08-rolling-and-static-equilibrium.pdf
+    title: Download chapter PDF
+    static: true
 title: 8. Rolling and Static Equilibrium
 short_title: "Ch. 8 — Rolling and Equilibrium"
 label: ch-8

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-02-kinematics.pdf
+    title: Download chapter PDF
+    static: true
 title: 2. Kinematics
 short_title: "Ch. 2 — Kinematics"
 label: ch-2

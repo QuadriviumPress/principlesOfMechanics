@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-06-system-of-particles.pdf
+    title: Download chapter PDF
+    static: true
 
 title: 6. System of Particles
 

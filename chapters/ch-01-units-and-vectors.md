@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-01-units-and-vectors.pdf
+    title: Download chapter PDF
+    static: true
 title: 1. Units and Vectors
 short_title: "Ch. 1 — Units and Vectors"
 label: ch-1

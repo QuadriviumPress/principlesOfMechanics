@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-10-oscillatory-motion.pdf
+    title: Download chapter PDF
+    static: true
 title: 10. Oscillatory Motion
 short_title: "Ch. 10 — Oscillatory Motion"
 label: ch-10

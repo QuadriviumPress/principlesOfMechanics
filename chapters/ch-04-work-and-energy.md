@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-04-work-and-energy.pdf
+    title: Download chapter PDF
+    static: true
 title: 4. Work and Energy
 short_title: "Ch. 4 — Work and Energy"
 label: ch-4

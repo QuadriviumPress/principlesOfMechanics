@@ -66,3 +66,19 @@ directories and are not part of the published book.
 ## Source conversion
 
 See [Bindery’s conversion guide and Python helpers](https://github.com/QuadriviumPress/bindery/tree/main/skills/quadrivium-book-to-myst) for EPUB extraction, PDF rendering, cropping and LaTeX splitting.
+
+## Individual chapter PDFs
+
+With the full PDF in `exports/` (from `npm run build:pdf` or the Exports
+artifact), run the following in a Python virtual environment before building
+the site.
+
+```sh
+python3 -m pip install PyMuPDF==1.26.7 PyYAML==6.0.3
+npm run build:chapters
+npm run build
+```
+
+Each chapter keeps the book's printed page numbers and includes its attribution
+page. Pages deployment runs the extraction automatically when a compatible
+book PDF is available.

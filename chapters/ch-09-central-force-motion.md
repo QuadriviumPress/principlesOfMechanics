@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-09-central-force-motion.pdf
+    title: Download chapter PDF
+    static: true
 title: 9. Central Force Motion
 short_title: "Ch. 9 — Central Force Motion"
 label: ch-9

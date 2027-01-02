@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-07-rotation-of-rigid-bodies.pdf
+    title: Download chapter PDF
+    static: true
 title: 7. Rotation of Rigid Bodies
 short_title: "Ch. 7 — Rotation"
 label: ch-7

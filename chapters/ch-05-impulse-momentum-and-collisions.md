@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-05-impulse-momentum-and-collisions.pdf
+    title: Download chapter PDF
+    static: true
 title: 5. Impulse, Momentum, and Collisions
 short_title: "Ch. 5 — Impulse & Momentum"
 label: ch-5

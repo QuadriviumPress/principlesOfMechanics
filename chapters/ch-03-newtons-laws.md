@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-03-newtons-laws.pdf
+    title: Download chapter PDF
+    static: true
 title: 3. Newton’s Laws
 short_title: "Ch. 3 — Newton's Laws"
 label: ch-3
