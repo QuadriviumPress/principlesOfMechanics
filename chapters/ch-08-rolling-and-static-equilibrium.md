@@ -5,7 +5,7 @@ label: ch-8
 doi: 10.1007/978-3-030-15195-9_8
 ---
 
-[Summary](#review-08-summary) · [Self-check](#ex:review:08) · [Problems](#review-08-problems)
+[Summary](#review-08-summary) · [Self-check](#ex:review:08) · [Problems](#review-08-problems) · [Before you move on](#check-08)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1075,3 +1075,10 @@ A wheel raised over a step
 
 Three identical uniform blocks on top of each other
 ```
+
+(check-08)=
+## Before you move on
+
+Where is the instantaneous center of rotation of a wheel rolling without slipping?
+
+Next · [9. Central Force Motion](ch-09-central-force-motion.md)

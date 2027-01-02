@@ -12,6 +12,10 @@ rigid bodies, rolling and static equilibrium, central force motion, and
 oscillatory motion — with worked examples and end-of-chapter problems
 throughout.
 
+## Who this book is for
+
+This introduction to mechanics is for students comfortable with algebra and trigonometry who are learning calculus. You will use vectors, derivatives, and integrals to describe motion and relate it to forces and energy.
+
 ## Start reading
 
 Begin with [Units and Vectors](chapters/ch-01-units-and-vectors.md).
@@ -31,7 +35,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 Yes. Perpendicular vectors have zero projection along each other, so their dot product vanishes.
 
-[Review vectors](chapters/ch-01-units-and-vectors.md)
+[Review the scalar product](chapters/ch-01-units-and-vectors.md#quick-review-1)
 ```
 
 ```{admonition} How much work does a purely centripetal force do in one circular orbit?
@@ -39,7 +43,7 @@ Yes. Perpendicular vectors have zero projection along each other, so their dot p
 
 Zero. At every instant the force is perpendicular to the displacement, so each contribution to the work vanishes.
 
-[Review work and energy](chapters/ch-04-work-and-energy.md)
+[Review work by a constant force](chapters/ch-04-work-and-energy.md#sec-4-2-1)
 ```
 
 ```{admonition} What happens to circular orbital speed when the orbital radius quadruples around the same planet?
@@ -47,7 +51,7 @@ Zero. At every instant the force is perpendicular to the displacement, so each c
 
 The speed halves. Equating gravitational and centripetal accelerations makes the speed inversely proportional to the square root of radius.
 
-[Review circular orbits](chapters/ch-09-central-force-motion.md)
+[Review circular orbits](chapters/ch-09-central-force-motion.md#sec-9-5)
 ```
 
 ## Contents

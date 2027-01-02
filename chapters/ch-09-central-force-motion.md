@@ -5,7 +5,7 @@ label: ch-9
 doi: 10.1007/978-3-030-15195-9_9
 ---
 
-[Summary](#review-09-summary) · [Self-check](#ex:review:09) · [Problems](#review-09-problems)
+[Summary](#review-09-summary) · [Self-check](#ex:review:09) · [Problems](#review-09-problems) · [Before you move on](#check-09)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -2052,3 +2052,10 @@ A satellite is at a distance of $1.2R_{E}$ from the center of the earth. Find th
 
 Suppose the earth suddenly stops moving about the sun; find the time it would take the earth to fall to the sun.
 ```
+
+(check-09)=
+## Before you move on
+
+Why does angular momentum stay constant under a central force?
+
+Next · [10. Oscillatory Motion](ch-10-oscillatory-motion.md)

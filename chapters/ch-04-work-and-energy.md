@@ -5,7 +5,7 @@ label: ch-4
 doi: 10.1007/978-3-030-15195-9_4
 ---
 
-[Summary](#review-04-summary) · [Self-check](#ex:review:04) · [Problems](#review-04-problems)
+[Summary](#review-04-summary) · [Self-check](#ex:review:04) · [Problems](#review-04-problems) · [Before you move on](#check-04)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1821,3 +1821,10 @@ A block hanging from a spring
 
 The potential energy versus position of a particle
 ```
+
+(check-04)=
+## Before you move on
+
+How can a force do negative work on an object?
+
+Next · [5. Impulse, Momentum, and Collisions](ch-05-impulse-momentum-and-collisions.md)

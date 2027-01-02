@@ -5,7 +5,7 @@ label: ch-5
 doi: 10.1007/978-3-030-15195-9_5
 ---
 
-[Summary](#review-05-summary) · [Self-check](#ex:review:05) · [Problems](#review-05-problems)
+[Summary](#review-05-summary) · [Self-check](#ex:review:05) · [Problems](#review-05-problems) · [Before you move on](#check-05)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1395,3 +1395,10 @@ A block moving along the y-axis subject to a force
 
 A conical pendulum of mass m and length L is in uniform circular motion with a velocity v
 ```
+
+(check-05)=
+## Before you move on
+
+How would you determine impulse from a force–time graph?
+
+Next · [6. System of Particles](ch-06-system-of-particles.md)

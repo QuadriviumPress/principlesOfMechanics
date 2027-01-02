@@ -5,7 +5,7 @@ label: ch-3
 doi: 10.1007/978-3-030-15195-9_3
 ---
 
-[Summary](#review-03-summary) · [Self-check](#ex:review:03) · [Problems](#review-03-problems)
+[Summary](#review-03-summary) · [Self-check](#ex:review:03) · [Problems](#review-03-problems) · [Before you move on](#check-03)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1237,3 +1237,10 @@ A car moving on a curved path
 
 A block of mass *m* on a frictionless table is attached to light string that passes through the center of the table and is connected to a larger block of mass *M*
 ```
+
+(check-03)=
+## Before you move on
+
+Which two bodies experience the forces in a third-law pair?
+
+Next · [4. Work and Energy](ch-04-work-and-energy.md)

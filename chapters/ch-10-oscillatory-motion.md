@@ -5,7 +5,7 @@ label: ch-10
 doi: 10.1007/978-3-030-15195-9_10
 ---
 
-[Summary](#review-10-summary) · [Self-check](#ex:review:10) · [Problems](#review-10-problems)
+[Summary](#review-10-summary) · [Self-check](#ex:review:10) · [Problems](#review-10-problems) · [Before you move on](#check-10)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1887,3 +1887,8 @@ A damped oscillator
 
 A forced oscillator
 ```
+
+(check-10)=
+## Before you move on
+
+How does increasing the mass change the period of a spring oscillator?

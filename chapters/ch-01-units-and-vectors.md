@@ -5,7 +5,7 @@ label: ch-1
 doi: 10.1007/978-3-030-15195-9_1
 ---
 
-[Summary](#review-01-summary) · [Self-check](#ex:review:01) · [Problems](#review-01-problems)
+[Summary](#review-01-summary) · [Self-check](#ex:review:01) · [Problems](#review-01-problems) · [Before you move on](#check-01)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -342,6 +342,7 @@ Associative law of addition
 
 The unit vector is a vector of magnitude equal to 1, and with the same direction of $\mathbf{A}$. For every $\mathbf{A}\ne 0, \mathbf{a}=\mathbf{A}/|\mathbf{A}|$ is a unit vector.
 
+(quick-review-1)=
 ### 1.6.9 The Scalar (Dot) Product
 
 The scalar product is a scalar quantity defined as $\mathbf{A}\cdot \mathbf{B}=AB\cos \theta$, where $\theta$ is the smaller angle between $\mathbf{A}$ and $\mathbf{B}$ $(0\le \theta \le \pi )$ (see [](#fig-1-13)).
@@ -1436,3 +1437,10 @@ A force field is given by $\mathbf{F}=-kx\mathbf{i}-ky\mathbf{j}$, find (a) $\na
 
 Vectors $\mathbf{A}, \mathbf{B}, \mathbf{C}$ and $\mathbf{D}$
 ```
+
+(check-01)=
+## Before you move on
+
+Can a dimensionally consistent formula still give the wrong answer? Give an example.
+
+Next · [2. Kinematics](ch-02-kinematics.md)

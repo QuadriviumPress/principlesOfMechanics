@@ -5,7 +5,7 @@ label: ch-7
 doi: 10.1007/978-3-030-15195-9_7
 ---
 
-[Summary](#review-07-summary) · [Self-check](#ex:review:07) · [Problems](#review-07-problems)
+[Summary](#review-07-summary) · [Self-check](#ex:review:07) · [Problems](#review-07-problems) · [Before you move on](#check-07)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1506,3 +1506,10 @@ An elliptical quadrant
 
 A uniform rod of length L and mass M is pivoted at $\mathrm {O}$. A projectile of mass m moving at velocity v collides with the rod and sticks to it
 ```
+
+(check-07)=
+## Before you move on
+
+Why does moving mass away from the rotation axis change the angular acceleration at fixed torque?
+
+Next · [8. Rolling and Static Equilibrium](ch-08-rolling-and-static-equilibrium.md)

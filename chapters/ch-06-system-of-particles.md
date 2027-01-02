@@ -10,7 +10,7 @@ doi: 10.1007/978-3-030-15195-9_6
 
 ---
 
-[Summary](#review-06-summary) · [Self-check](#ex:review:06) · [Problems](#review-06-problems)
+[Summary](#review-06-summary) · [Self-check](#ex:review:06) · [Problems](#review-06-problems) · [Before you move on](#check-06)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1619,3 +1619,10 @@ The acceleration of the center of mass of two masses acted upon by different for
 
 By neglecting friction between the boat and water, the center of mass can be used to find the distance moved by the boat
 ```
+
+(check-06)=
+## Before you move on
+
+Which forces can change the motion of a system’s center of mass?
+
+Next · [7. Rotation of Rigid Bodies](ch-07-rotation-of-rigid-bodies.md)

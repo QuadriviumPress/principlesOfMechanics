@@ -5,7 +5,7 @@ label: ch-2
 doi: 10.1007/978-3-030-15195-9_2
 ---
 
-[Summary](#review-02-summary) · [Self-check](#ex:review:02) · [Problems](#review-02-problems)
+[Summary](#review-02-summary) · [Self-check](#ex:review:02) · [Problems](#review-02-problems) · [Before you move on](#check-02)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1843,3 +1843,10 @@ A car moves at a constant speed of 40 $\mathrm{km}/\mathrm{h}$ along curved path
 
 An aircraft tracked by a radar coordinates
 ```
+
+(check-02)=
+## Before you move on
+
+How can a speed stay fixed while velocity changes?
+
+Next · [3. Newton’s Laws](ch-03-newtons-laws.md)
