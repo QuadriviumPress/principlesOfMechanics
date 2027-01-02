@@ -26,6 +26,8 @@ at the end of the chapter without looking back at the example.
 Try the **Self-check** before the problem set. Explain your prediction, then
 open the solution to compare your reasoning.
 
+**Worked examples** · [Testing perpendicularity](chapters/ch-01-units-and-vectors.md#worked-01) · [Pulling at an angle](chapters/ch-04-work-and-energy.md#worked-04) · [Comparing circular speeds](chapters/ch-09-central-force-motion.md#worked-09)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.

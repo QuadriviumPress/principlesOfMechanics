@@ -5,7 +5,7 @@ label: ch-1
 doi: 10.1007/978-3-030-15195-9_1
 ---
 
-[Summary](#review-01-summary) · [Self-check](#ex:review:01) · [Problems](#review-01-problems) · [Before you move on](#check-01)
+[Summary](#review-01-summary) · [Self-check](#ex:review:01) · [Problems](#review-01-problems) · [Testing perpendicularity](#worked-01) · [Before you move on](#check-01)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1437,6 +1437,27 @@ A force field is given by $\mathbf{F}=-kx\mathbf{i}-ky\mathbf{j}$, find (a) $\na
 
 Vectors $\mathbf{A}, \mathbf{B}, \mathbf{C}$ and $\mathbf{D}$
 ```
+
+(worked-01)=
+## Testing perpendicularity
+
+**Quick reference** — In Cartesian coordinates with orthonormal axes, the dot product is the sum of matching component products.
+
+```{admonition} Worked example
+**Problem** — Are the nonzero vectors $(3,4)$ and $(-8,6)$ perpendicular?
+
+**Strategy** — Calculate their dot product without finding either direction angle.
+
+**Solution** — The sum is $3(-8)+4(6)=0$, so the angle is 90°.
+
+**Check** — Rotating $(3,4)$ by a quarter turn gives $(-4,3)$. Doubling gives the second vector.
+```
+
+```{warning} Common mistake
+A zero vector also gives a zero dot product. Check both lengths before assigning an angle.
+```
+
+**Explore further** — See [vector operations](https://quadriviumpress.com/dynamicsTextbook/ch-01-calculus-and-vectors/) in *Second-Year Dynamics*.
 
 (check-01)=
 ## Before you move on

@@ -5,7 +5,7 @@ label: ch-9
 doi: 10.1007/978-3-030-15195-9_9
 ---
 
-[Summary](#review-09-summary) · [Self-check](#ex:review:09) · [Problems](#review-09-problems) · [Before you move on](#check-09)
+[Summary](#review-09-summary) · [Self-check](#ex:review:09) · [Problems](#review-09-problems) · [Comparing circular speeds](#worked-09) · [Before you move on](#check-09)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -2052,6 +2052,27 @@ A satellite is at a distance of $1.2R_{E}$ from the center of the earth. Find th
 
 Suppose the earth suddenly stops moving about the sun; find the time it would take the earth to fall to the sun.
 ```
+
+(worked-09)=
+## Comparing circular speeds
+
+**Quick reference** — For a circular orbit about a much larger mass $M$, $v=\sqrt{GM/r}$.
+
+```{admonition} Worked example
+**Problem** — How does the speed change when the orbital radius grows from $r$ to $9r$ around the same mass?
+
+**Strategy** — Take a ratio to eliminate $GM$.
+
+**Solution** — The new speed divided by the original is $\sqrt{1/9}=1/3$.
+
+**Check** — The path is nine times as long and the speed is one third as great. The period grows by a factor of 27.
+```
+
+```{warning} Common mistake
+A higher circular orbit requires more total mechanical energy even though the orbital speed is lower.
+```
+
+**Explore further** — See [Kepler’s third law](https://quadriviumpress.com/dynamicsTextbook/ch-11-orbits-and-kepler-s-laws/) in *Second-Year Dynamics*.
 
 (check-09)=
 ## Before you move on

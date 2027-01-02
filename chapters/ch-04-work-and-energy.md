@@ -5,7 +5,7 @@ label: ch-4
 doi: 10.1007/978-3-030-15195-9_4
 ---
 
-[Summary](#review-04-summary) · [Self-check](#ex:review:04) · [Problems](#review-04-problems) · [Before you move on](#check-04)
+[Summary](#review-04-summary) · [Self-check](#ex:review:04) · [Problems](#review-04-problems) · [Pulling at an angle](#worked-04) · [Before you move on](#check-04)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1821,6 +1821,27 @@ A block hanging from a spring
 
 The potential energy versus position of a particle
 ```
+
+(worked-04)=
+## Pulling at an angle
+
+**Quick reference** — For a constant force and straight displacement, $W=Fd\cos\theta$.
+
+```{admonition} Worked example
+**Problem** — A rope pulls with 50 N at 60° above horizontal while a sled travels 4 m horizontally. How much work does the rope do?
+
+**Strategy** — Project the pull along the displacement.
+
+**Solution** — The horizontal component is 25 N, so the work is $25(4)=100$ J.
+
+**Check** — A horizontal pull of the same magnitude would do 200 J. The angled pull does half as much.
+```
+
+```{warning} Common mistake
+The rope’s work is only one contribution. Friction can reduce the net work on the sled.
+```
+
+**Explore further** — See [work, impulse, and power](https://quadriviumpress.com/universityPhysicsIClassicalMechanics/ch-07-impulse-work-and-power/) in *University Physics I: Classical Mechanics*.
 
 (check-04)=
 ## Before you move on
